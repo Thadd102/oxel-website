@@ -1,0 +1,207 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Roboto";
+    margin: 0;
+    overflow-x: hidden;
+}
+
+#nav {
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.end-nav h4 {
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+#btn-nav {
+    color: white;
+    background-color: #714b67;
+}
+
+#logo {
+    font-size: 30px;
+    color: #0f090e9d;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.hero {
+
+    margin-top: 70px;
+}
+
+.hero-text {
+    font-family: "Caveat Brush", cursive;
+    font-size: 60px;
+    font-weight: lighter;
+    letter-spacing: 0.3rem;
+    font-style: italic;
+
+}
+
+.hero-text-background {
+    background-color: #ffb234;
+    border-radius: 40px 90px 10px 70px;
+    margin-top: -10px;
+}
+
+.hero-subtext {
+    margin-top: 18px;
+    font-family: "Caveat Brush", cursive;
+    font-size: 50px;
+    letter-spacing: .1rem;
+}
+
+.underline {
+    text-decoration: underline;
+    text-decoration-color: rgb(0, 174, 255);
+    text-decoration-thickness: calc(7px);
+}
+
+
+
+
+/* Custom styling for the Odoo app look */
+.app-card {
+    background: white;
+    border-radius: 5px;
+    aspect-ratio: 1 / 1;
+    /* Keeps the box perfectly square */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 5px;
+    /* width: 120px; */
+}
+
+.app-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.app-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+
+}
+
+.icon-img {
+    width: 60%;
+    height: auto;
+
+}
+
+#app {
+
+    /* margin-right: 30px; */
+    /* padding-left: 150px; */
+}
+
+#toggle {
+    font-size: 50px;
+    color: #333;
+}
+
+.toggles {
+    display: flex;
+    justify-content: space-around;
+}
+
+#toggle-text {
+    font-size: 4px;
+    display: inline-block;
+    margin-top: 11px;
+    color: #333;
+}
+
+.toggle-textt {
+    display: inline-block;
+    margin-top: 11px;
+    color: #333;
+}
+
+#texx p,
+h3 {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.comment {
+    display: flex;
+    justify-content: right;
+
+}
+
+.text-center {
+    font-size: 50px;
+    font-family: "Caveat Brush", cursive;
+    font-weight: lighter !important;
+}
+
+.bg {
+    background-color: #ffb234;
+    border-radius: 40px 90px 10px 70px;
+    height: 17px;
+
+}
+
+.tx {
+    text-decoration: underline;
+    text-decoration-color: rgb(0, 174, 255);
+    text-decoration-thickness: calc(7px);
+
+}
+
+.video {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+
+}
+
+#hv {
+    display: flex;
+    height: 100% !important;
+    width: 60%;
+    object-fit: cover;
+    justify-content: center;
+    margin: auto;
+
+}
+
+
+.txi {
+    text-decoration: underline;
+    text-decoration-color: #ffb234;
+    text-decoration-thickness: calc(7px);
+}
+
+#bg-center {
+    display: flex;
+    height: 100% !important;
+    width: 60%;
+    object-fit: cover;
+    justify-content: center;
+    margin: auto;
+
+}
+
+#hvv {
+    display: flex;
+    height: 80% !important;
+    width: 30%;
+    object-fit: cover;
+    justify-content: left;
+    /* margin: auto; */
+    margin-left: 350px;
+    margin-bottom: 200px;
+
+}
